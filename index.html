@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Ads Generator - Create Professional Video Advertisements</title>
+    <meta name="description" content="Generate professional video advertisements using AI. Upload images, select avatars, choose voices, and create compelling video ads in minutes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1>AI Video Ads</h1>
+                </div>
+                <nav class="header__nav">
+                    <button class="nav-link active" data-page="home">Home</button>
+                    <button class="nav-link" data-page="create">Create Ad</button>
+                    <button class="nav-link" data-page="dashboard">Dashboard</button>
+                </nav>
+                <div class="header__actions">
+                    <span class="credits-display">Credits: <span id="userCredits">10</span></span>
+                    <button class="btn btn--outline btn--sm" id="authBtn">Sign In</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Application Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section class="page active" id="homePage">
+            <div class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Create Professional Video Ads with AI</h1>
+                        <p class="hero-subtitle">Transform your product descriptions into engaging video advertisements using advanced AI technology. Upload images, select avatars, and generate compelling content in minutes.</p>
+                        <div class="hero-features">
+                            <div class="feature-badge">
+                                <span class="feature-icon">🤖</span>
+                                <span>AI Script Generation</span>
+                            </div>
+                            <div class="feature-badge">
+                                <span class="feature-icon">👤</span>
+                                <span>Avatar Animation</span>
+                            </div>
+                            <div class="feature-badge">
+                                <span class="feature-icon">🎤</span>
+                                <span>Voice Synthesis</span>
+                            </div>
+                            <div class="feature-badge">
+                                <span class="feature-icon">📸</span>
+                                <span>Image Integration</span>
+                            </div>
+                        </div>
+                        <div class="hero-actions">
+                            <button class="btn btn--primary btn--lg" id="startCreatingBtn">Start Creating</button>
+                            <button class="btn btn--outline btn--lg" id="viewDemoBtn">Watch Demo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-showcase">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Powerful Features</h2>
+                        <p class="section-subtitle">Everything you need to create professional video advertisements</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-card__icon">🎬</div>
+                            <h3 class="feature-card__title">Multiple Video Styles</h3>
+                            <p class="feature-card__description">Choose from various video templates and styles to match your brand and campaign goals.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-card__icon">⚡</div>
+                            <h3 class="feature-card__title">Quick Generation</h3>
+                            <p class="feature-card__description">Generate professional video ads in minutes, not hours. Perfect for fast-paced marketing campaigns.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-card__icon">🎯</div>
+                            <h3 class="feature-card__title">Targeted Content</h3>
+                            <p class="feature-card__description">AI analyzes your product to create targeted, compelling scripts that convert viewers into customers.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-card__icon">💼</div>
+                            <h3 class="feature-card__title">Professional Quality</h3>
+                            <p class="feature-card__description">High-quality output suitable for social media, websites, and professional marketing campaigns.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Create Ad Page -->
+        <section class="page" id="createPage">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Create Your Video Ad</h2>
+                    <p class="page-subtitle">Follow these steps to generate your professional video advertisement</p>
+                </div>
+                
+                <div class="creation-workflow">
+                    <div class="workflow-steps">
+                        <div class="step-indicator">
+                            <div class="step active" data-step="1">
+                                <span class="step-number">1</span>
+                                <span class="step-label">Product Info</span>
+                            </div>
+                            <div class="step" data-step="2">
+                                <span class="step-number">2</span>
+                                <span class="step-label">Script</span>
+                            </div>
+                            <div class="step" data-step="3">
+                                <span class="step-number">3</span>
+                                <span class="step-label">Images</span>
+                            </div>
+                            <div class="step" data-step="4">
+                                <span class="step-number">4</span>
+                                <span class="step-label">Avatar</span>
+                            </div>
+                            <div class="step" data-step="5">
+                                <span class="step-number">5</span>
+                                <span class="step-label">Voice</span>
+                            </div>
+                            <div class="step" data-step="6">
+                                <span class="step-number">6</span>
+                                <span class="step-label">Generate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="workflow-content">
+                        <!-- Step 1: Product Information -->
+                        <div class="step-content active" data-content="1">
+                            <div class="form-section">
+                                <h3 class="form-title">Tell us about your product</h3>
+                                <div class="form-group">
+                                    <label class="form-label" for="productName">Product Name</label>
+                                    <input type="text" class="form-control" id="productName" placeholder="Enter your product name">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="productDescription">Product Description</label>
+                                    <textarea class="form-control" id="productDescription" rows="4" placeholder="Describe your product, its features, benefits, and target audience..."></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="productCategory">Category</label>
+                                    <select class="form-control" id="productCategory">
+                                        <option value="">Select a category</option>
+                                        <option value="technology">Technology</option>
+                                        <option value="fashion">Fashion</option>
+                                        <option value="health">Health & Wellness</option>
+                                        <option value="home">Home & Garden</option>
+                                        <option value="business">Business Services</option>
+                                        <option value="food">Food & Beverage</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn--primary" id="generateScriptBtn">Generate Scripts</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Script Selection -->
+                        <div class="step-content" data-content="2">
+                            <div class="form-section">
+                                <h3 class="form-title">Choose your script</h3>
+                                <div class="scripts-container" id="scriptsContainer">
+                                    <div class="loading-message">Generate scripts from the previous step to continue...</div>
+                                </div>
+                                <button class="btn btn--primary" id="selectScriptBtn" disabled>Continue with Selected Script</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Image Upload -->
+                        <div class="step-content" data-content="3">
+                            <div class="form-section">
+                                <h3 class="form-title">Upload product images</h3>
+                                <div class="image-upload-area" id="imageUploadArea">
+                                    <div class="upload-placeholder">
+                                        <span class="upload-icon">📸</span>
+                                        <p>Drag and drop images here or click to browse</p>
+                                        <p class="upload-note">Supports JPG, PNG, WebP (max 5MB each)</p>
+                                    </div>
+                                    <input type="file" id="imageInput" multiple accept="image/*" hidden>
+                                </div>
+                                <div class="uploaded-images" id="uploadedImages"></div>
+                                <button class="btn btn--primary" id="continueImagesBtn">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Avatar Selection -->
+                        <div class="step-content" data-content="4">
+                            <div class="form-section">
+                                <h3 class="form-title">Select an avatar</h3>
+                                <div class="avatars-grid" id="avatarsGrid">
+                                    <!-- Avatars will be loaded dynamically -->
+                                </div>
+                                <button class="btn btn--primary" id="selectAvatarBtn" disabled>Continue with Selected Avatar</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Voice Selection -->
+                        <div class="step-content" data-content="5">
+                            <div class="form-section">
+                                <h3 class="form-title">Choose a voice</h3>
+                                <div class="voices-list" id="voicesList">
+                                    <!-- Voices will be loaded dynamically -->
+                                </div>
+                                <button class="btn btn--primary" id="selectVoiceBtn" disabled>Continue with Selected Voice</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 6: Generate Video -->
+                        <div class="step-content" data-content="6">
+                            <div class="form-section">
+                                <h3 class="form-title">Generate your video</h3>
+                                <div class="generation-summary">
+                                    <h4>Summary</h4>
+                                    <div class="summary-item">
+                                        <strong>Product:</strong> <span id="summaryProduct">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <strong>Script:</strong> <span id="summaryScript">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <strong>Images:</strong> <span id="summaryImages">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <strong>Avatar:</strong> <span id="summaryAvatar">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <strong>Voice:</strong> <span id="summaryVoice">-</span>
+                                    </div>
+                                    <div class="cost-info">
+                                        <strong>Cost:</strong> 3 Credits
+                                    </div>
+                                </div>
+                                <button class="btn btn--primary btn--lg" id="generateVideoBtn">Generate Video Ad</button>
+                                <div class="generation-progress hidden" id="generationProgress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
+                                    </div>
+                                    <div class="progress-text">Generating your video advertisement...</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Page -->
+        <section class="page" id="dashboardPage">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Your Dashboard</h2>
+                    <p class="page-subtitle">Manage your video projects and account</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <div class="card__body">
+                            <h3 class="card-title">Account Overview</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-value" id="dashboardCredits">10</span>
+                                    <span class="stat-label">Credits Remaining</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value" id="videosCreated">0</span>
+                                    <span class="stat-label">Videos Created</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value" id="totalViews">0</span>
+                                    <span class="stat-label">Total Views</span>
+                                </div>
+                            </div>
+                            <button class="btn btn--primary" id="buyCreditsBtn">Buy More Credits</button>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <div class="card__body">
+                            <h3 class="card-title">Your Videos</h3>
+                            <div class="videos-list" id="videosList">
+                                <div class="empty-state">
+                                    <span class="empty-icon">🎬</span>
+                                    <p>No videos created yet</p>
+                                    <button class="btn btn--outline" id="createFirstVideoBtn">Create Your First Video</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Auth Modal -->
+    <div class="modal hidden" id="authModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Welcome to AI Video Ads</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Sign in to start creating professional video advertisements</p>
+                <div class="auth-buttons">
+                    <button class="btn btn--primary btn--full-width">Continue with Google</button>
+                    <button class="btn btn--outline btn--full-width">Continue with Email</button>
+                </div>
+                <p class="auth-note">By signing in, you agree to our Terms of Service and Privacy Policy</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal hidden" id="paymentModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Purchase Credits</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="pricing-options">
+                    <div class="pricing-card">
+                        <h4>Starter Pack</h4>
+                        <div class="price">$9.99</div>
+                        <div class="credits">10 Credits</div>
+                        <button class="btn btn--outline btn--full-width">Select</button>
+                    </div>
+                    <div class="pricing-card popular">
+                        <h4>Professional</h4>
+                        <div class="price">$24.99</div>
+                        <div class="credits">30 Credits</div>
+                        <div class="savings">Save 17%</div>
+                        <button class="btn btn--primary btn--full-width">Select</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h4>Enterprise</h4>
+                        <div class="price">$49.99</div>
+                        <div class="credits">70 Credits</div>
+                        <div class="savings">Save 29%</div>
+                        <button class="btn btn--outline btn--full-width">Select</button>
+                    </div>
+                </div>
+                <div class="payment-info">
+                    <p>Secure payment powered by PayPal</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
